@@ -1,0 +1,7 @@
+name: ara5377
+version: 1.0.0
+description: ARA 5377 Chronicler Decision Making mind agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
